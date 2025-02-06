@@ -1,0 +1,1 @@
+This page provide you tip and tricks for application
